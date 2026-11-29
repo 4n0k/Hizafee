@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lo-fi Indie Songs</title>
+  <meta name="description" content="Original lo-fi indie songs. Listen and download.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <button id="theme" class="theme" type="button" aria-label="Switch to light theme">&#9728;</button>
+    <h1 id="artist">Artist Name</h1>
+    <p id="tagline">Lo-fi indie songs</p>
+  </header>
+
+  <main>
+    <ul class="grid" id="grid" aria-label="Songs"></ul>
+  </main>
+
+  <footer class="foot">
+    <nav id="links" aria-label="Links"></nav>
+    <p id="copy"></p>
+  </footer>
+
+  <div class="player" id="player" hidden>
+    <img id="p-cover" alt="" width="48" height="48">
+    <div class="p-info">
+      <strong id="p-title"></strong>
+      <input type="range" id="p-seek" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+    </div>
+    <span id="p-time">0:00</span>
+    <button id="p-prev" aria-label="Previous">&#9198;</button>
+    <button id="p-play" aria-label="Play or pause">&#9654;</button>
+    <button id="p-next" aria-label="Next">&#9197;</button>
+    <audio id="audio" preload="none"></audio>
+  </div>
+
+  <script src="js/tracks.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
