@@ -17,11 +17,11 @@ const SITE = {
 };
 
 const TRACKS = [
-  { title: "Song One",   year: 2024, album: "2277884262", track: "3799158289", minimal: true, color: "#256d8b", url: "https://hizafee.bandcamp.com/album/moscas-volantes" },
-  { title: "Song Two",   year: 2026, track: "XXXXXXX", minimal: true, color: "#2a6fb8", url: "https://hizafee.bandcamp.com/track/song-two" },
-  { title: "Song Three", year: 2026, track: "XXXXXXX", minimal: true, color: "#2f8f6b", url: "https://hizafee.bandcamp.com/track/song-three" },
-  { title: "Song Four",  year: 2026, track: "XXXXXXX", minimal: true, color: "#7b4fa3", url: "https://hizafee.bandcamp.com/track/song-four" },
-  { title: "Song Five",  year: 2026, track: "XXXXXXX", minimal: true, color: "#d4912a", url: "https://hizafee.bandcamp.com/track/song-five" },
-  { title: "Song Six",   year: 2026, track: "XXXXXXX", minimal: true, color: "#2a8a93", url: "https://YOURNAME.bandcamp.com/track/song-six" }
+  { title: "Setnalov Sacsom",   year: 2024, album: "2277884262", track: "3799158289", minimal: true, color: "#256d8b", url: "https://hizafee.bandcamp.com/album/moscas-volantes" },
+  { title: "NUBES",   year: 2024, album: "2277884262", track: "443781035", minimal: true, color: "#5d97ab", url: "https://hizafee.bandcamp.com/track/nubes" },
+  { title: "Tertúlia 16", year: 2024, album: "2277884262", track: "3043865976", minimal: true, color: "#0d1229", url: "https://hizafee.bandcamp.com/track/tert-lia-16" },
+  { title: "1998",  year: 2025, album: "2277884262", track: "625284954", minimal: true, color: "#23475f", url: "https://hizafee.bandcamp.com/track/1998" },
+  { title: "Serendipidade de um Ósculo",  year: 2025, album: "2277884262", track: "1790964663", minimal: true, color: "#fd6746", url: "https://hizafee.bandcamp.com/track/serendipidade-de-um-sculo" },
+  { title: "Epílogo",   year: 2024, album: "2277884262", track: "861670241", minimal: true, color: "#171e24", url: "https://hizafee.bandcamp.com/track/ep-logo" }
 ];
  
